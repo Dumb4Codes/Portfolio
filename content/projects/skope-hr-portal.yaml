@@ -6,7 +6,7 @@ order: 3
 year: 2026
 role: Designed, built, tested and deployed
 tagline: Replaced a WhatsApp attendance group with payroll that matches to the paisa.
-summary: An HR web app for about 53 staff covering attendance, shifts and rosters, overtime, salary,
+summary: An HR web app for 70+ staff covering attendance, shifts and rosters, overtime, salary,
   payroll and PDF payslips. It replaced the WhatsApp group where staff posted their login and logout
   times.
 problem: Attendance lived in a chat group and payroll lived in a spreadsheet. Overnight kitchen
@@ -34,7 +34,7 @@ outcome: Went live on 16 October 2026 after passing 191 automated checks, and th
 metrics:
   - value: ₹0.00
     label: difference vs the budget sheet, every person checked
-  - value: "53"
+  - value: "70+"
     label: staff on one payroll
   - value: "191"
     label: automated checks passed

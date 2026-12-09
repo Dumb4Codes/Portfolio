@@ -14,7 +14,7 @@ highlights:
     gap with a route guard.
   - Wrote a 464-check Playwright suite that runs as each of 6 roles on desktop and phone and checks
     the exact stock-ledger numbers after every step of the business flow.
-  - Built and deployed the SKOPE HR Portal (Next.js 16, Supabase Postgres, Drizzle) for about 53
+  - Built and deployed the SKOPE HR Portal (Next.js 16, Supabase Postgres, Drizzle) for 70+
     staff; its first payroll matched the company's budget sheet to the paisa.
   - Built mydeliveryboy, an errand and multi-stop delivery service with no-login booking, a rider
     desk, rider phone pages and live tracking, covered by 272 automated tests.
