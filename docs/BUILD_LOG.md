@@ -196,3 +196,5 @@ The range line now reads "934+ automated tests" because that is what the project
 | `intro-frames.mjs` | Frames of the first-visit intro at 120…1900 ms plus its timing: `node scripts/intro-frames.mjs <outDir> 1440x900` |
 | `resume-pdf.mjs` | HTML résumé → A4 PDF with clickable links: `node scripts/resume-pdf.mjs in.html out.pdf` |
 | `shots.mjs` | Stops updated for the new home sections |
+
+**2026-12-13:** HASVIK Technologies ended in October 2026 (`end: 2026-10`), confirmed by the owner. This replaces the earlier "Present" note; the bio and the served résumé match.
